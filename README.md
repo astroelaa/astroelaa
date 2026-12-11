@@ -8,11 +8,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0E7C86&center=true&vCenter=true&width=620&lines=Quantum+%26+Software+Engineer;AI+%26+Quantum+Machine+Learning;Building+hybrid+AI-quantum+systems;Researcher+%40+AIU+%C2%B7+QAfrica+%C2%B7+QCircle;Writer+%C2%B7+Musician+%C2%B7+Digital+Artist)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7B2FF7&center=true&vCenter=true&width=640&lines=Quantum+%26+Software+Engineer;AI+%26+Quantum+Machine+Learning;Building+hybrid+AI-quantum+systems;Researcher+%40+AIU+%C2%B7+QAfrica+%C2%B7+QCircle;Writer+%C2%B7+Musician+%C2%B7+Digital+Artist)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alaa-ahmed-507b991ba)
-![Location](https://img.shields.io/badge/Alexandria%2C%20Egypt-1b2a4a?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Profile views](https://komarev.com/ghpvc/?username=astroelaa&style=for-the-badge&color=0e7c86)
+![Location](https://img.shields.io/badge/Alexandria%2C%20Egypt-2a1a5e?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Profile views](https://komarev.com/ghpvc/?username=astroelaa&style=for-the-badge&color=7b2ff7)
 
 </div>
 
@@ -26,6 +26,12 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 - Learning cybersecurity (TryHackMe)
 - Writer · Musician · Digital artist
 - Based in Alexandria, Egypt
+
+## Currently
+
+- Building the AI side of **SkillBridge** — agent tooling, evaluation, and safety for a learning platform
+- Researching quantum machine learning and post-quantum cryptography
+- Open to collaboration on AI engineering and quantum computing projects
 
 ## Featured projects
 
@@ -69,16 +75,25 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 
 </div>
 
+## Focus areas
+
+| Area | Focus |
+|---|---|
+| AI engineering | LLM applications, agents, RAG, evaluation, safety |
+| Quantum computing | QML, variational circuits, error correction |
+| Quantum cryptography | Post-quantum migration, QKD, security analysis |
+| Distributed systems | Parallel computing, fault tolerance, scalability |
+
 ## GitHub stats
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=astroelaa&theme=tokyonight" width="100%"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=astroelaa&theme=tokyonight"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=astroelaa&theme=tokyonight"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=astroelaa&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=astroelaa&theme=dracula" width="100%"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=astroelaa&theme=dracula"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=astroelaa&theme=dracula"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=astroelaa&theme=dracula"/>
 
-<img src="https://streak-stats.demolab.com/?user=astroelaa&theme=tokyonight&hide_border=true&background=1b2a4a"/>
+<img src="https://streak-stats.demolab.com/?user=astroelaa&hide_border=true&background=1b1035&stroke=7b2ff7&ring=7b2ff7&fire=bb86fc&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=bb86fc&sideLabels=bb86fc&dates=9d8cff"/>
 
 </div>
 
