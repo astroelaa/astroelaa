@@ -1,4 +1,10 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a4a,50:0e7c86,100:7b2ff7&height=200&section=header&text=A'laa%20Ahmed&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Quantum%20%26%20Software%20Engineer%20%C2%B7%20AI%20%26%20QML&descAlignY=58&descSize=18"/>
+<div align="center">
+
+# A'laa Ahmed
+
+### Quantum & Software Engineer · AI & QML
+
+</div>
 
 <div align="center">
 
@@ -30,7 +36,7 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 | [customer_support_agent](https://github.com/astroelaa/customer_support_agent) | Customer support AI agent with tool calling, human handoff and Gradio UI (CrewAI + Gemini) |
 | [miniragproject_](https://github.com/astroelaa/miniragproject_) | Retrieval-augmented generation (RAG) project |
 | [data-analyst-copilot](https://github.com/astroelaa/data-analyst-copilot) | AI copilot for data analysis |
-| [dis_project](https://github.com/astroelaa/dis_project) | Parallel and Distributed Hash Cracker: coordinator/worker brute-force SHA-256 cracking in Java |
+| [dis_project](https://github.com/astroelaa/dis_project) | Parallel and Distributed Hash Cracker: coordinator/worker system brute-forcing SHA-256 hashes across machines — chunked work distribution with leases, multi-threaded workers using all CPU cores, thread-safe design, reader thread for fast ABORT handling, fault tolerance when a worker dies |
 | [Mini_MARIE](https://github.com/astroelaa/Mini_MARIE) | MARIE assembly matrix calculator (2x2/3x3, add/subtract/multiply) with a Python MARIE interpreter |
 
 ## Tech stack
@@ -44,13 +50,22 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![PennyLane](https://img.shields.io/badge/PennyLane-000000?style=for-the-badge&logo=pennylane&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**AI / ML:** LangChain · LangGraph · RAG · CrewAI · Gemini / Groq APIs · Prompt engineering · LLM evaluation
-**Quantum:** Qiskit · Quantum machine learning · Quantum cryptography · Post-quantum cryptography
-**Systems:** OpenMP · MPI · Distributed systems · Computer architecture
+**AI / ML:** LangChain · LangGraph · RAG · CrewAI · PyTorch · TensorFlow · scikit-learn · Gemini / Groq APIs · Prompt engineering · LLM evaluation · Embeddings · Vector search
+**Quantum:** Qiskit · PennyLane · Quantum machine learning · Variational quantum circuits · Quantum cryptography · Post-quantum cryptography · Quantum error correction
+**Systems:** OpenMP · MPI · Distributed systems · Computer architecture · REST APIs · PostgreSQL · Docker
 
 </div>
 
@@ -58,12 +73,12 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=astroelaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1b2a4a"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=astroelaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=1b2a4a"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=astroelaa&theme=tokyonight" width="100%"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=astroelaa&theme=tokyonight"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=astroelaa&theme=tokyonight"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=astroelaa&theme=tokyonight"/>
 
 <img src="https://streak-stats.demolab.com/?user=astroelaa&theme=tokyonight&hide_border=true&background=1b2a4a"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=astroelaa&theme=tokyo-night&hide_border=true&bg_color=1b2a4a&color=ffffff&line=0e7c86&point=7b2ff7" width="100%"/>
 
 </div>
 
@@ -73,5 +88,3 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 - Location: Alexandria, Egypt
 
 > "As a quantum engineer, I see the coming era of AI as a convergence of intelligence and computation. AI will increasingly act as a scientific collaborator, accelerating discovery, optimization, and problem solving, while quantum computing will expand the limits of what can be computed. The greatest value lies in their integration."
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:0e7c86,100:1b2a4a&height=110&section=footer"/>
