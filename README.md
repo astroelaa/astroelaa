@@ -4,7 +4,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0E7C86&center=true&vCenter=true&width=620&lines=Quantum+%26+Software+Engineer;AI+%26+Quantum+Machine+Learning;Building+hybrid+AI-quantum+systems;Researcher+%40+AIU+%C2%B7+QAfrica+%C2%B7+QCircle;Writer+%C2%B7+Musician+%C2%B7+Digital+Artist)](https://git.io/typing-svg)
 
-![Egypt](https://img.shields.io/badge/Egyptian-%26%20proud-CE1126?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alaa-ahmed-507b991ba)
+![Location](https://img.shields.io/badge/Alexandria%2C%20Egypt-1b2a4a?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Profile views](https://komarev.com/ghpvc/?username=astroelaa&style=for-the-badge&color=0e7c86)
 
 </div>
@@ -13,12 +14,12 @@
 
 I'm a **Computer Science student at Alexandria University** (2023–2027) with additional quantum study at **Alamein International University**, building at the intersection of **artificial intelligence and quantum computing**. I believe the greatest value lies in their integration: AI engineering delivering practical value today, quantum expertise shaping what comes next.
 
-- 🔬 Researcher @ AIU · Member of **QAfrica** and **QCircle**
-- 🤖 Building **SkillBridge**, an AI learning platform (my graduation project) — LangChain, FastAPI, structured LLM output, prompt-injection defenses, agent tooling
-- ⚛️ Quantum computing & cryptography, QML, post-quantum security
-- 🛡️ Learning cybersecurity (TryHackMe)
-- ✍️ Writer · 🎵 Musician · 🎨 Digital artist
-- 🇪🇬 Egyptian & proud
+- Researcher @ AIU · Member of **QAfrica** and **QCircle**
+- Building **SkillBridge**, an AI learning platform (my graduation project) — LangChain, FastAPI, structured LLM output, prompt-injection defenses, agent tooling
+- Quantum computing and cryptography, QML, post-quantum security
+- Learning cybersecurity (TryHackMe)
+- Writer · Musician · Digital artist
+- Based in Alexandria, Egypt
 
 ## Featured projects
 
@@ -29,8 +30,8 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 | [customer_support_agent](https://github.com/astroelaa/customer_support_agent) | Customer support AI agent with tool calling, human handoff and Gradio UI (CrewAI + Gemini) |
 | [miniragproject_](https://github.com/astroelaa/miniragproject_) | Retrieval-augmented generation (RAG) project |
 | [data-analyst-copilot](https://github.com/astroelaa/data-analyst-copilot) | AI copilot for data analysis |
-| [dis_project](https://github.com/astroelaa/dis_project) | Parallel & Distributed Hash Cracker: coordinator/worker brute-force SHA-256 cracking in Java |
-| [Mini_MARIE](https://github.com/astroelaa/Mini_MARIE) | MARIE assembly matrix calculator (2×2/3×3, add/subtract/multiply) with a Python MARIE interpreter |
+| [dis_project](https://github.com/astroelaa/dis_project) | Parallel and Distributed Hash Cracker: coordinator/worker brute-force SHA-256 cracking in Java |
+| [Mini_MARIE](https://github.com/astroelaa/Mini_MARIE) | MARIE assembly matrix calculator (2x2/3x3, add/subtract/multiply) with a Python MARIE interpreter |
 
 ## Tech stack
 
@@ -68,7 +69,8 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 
 ## Connect
 
-- 📍 Egypt
+- LinkedIn: [alaa-ahmed-507b991ba](https://www.linkedin.com/in/alaa-ahmed-507b991ba)
+- Location: Alexandria, Egypt
 
 > "As a quantum engineer, I see the coming era of AI as a convergence of intelligence and computation. AI will increasingly act as a scientific collaborator, accelerating discovery, optimization, and problem solving, while quantum computing will expand the limits of what can be computed. The greatest value lies in their integration."
 
