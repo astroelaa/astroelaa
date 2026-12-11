@@ -4,7 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0E7C86&center=true&vCenter=true&width=620&lines=Quantum+%26+Software+Engineer;AI+%26+Quantum+Machine+Learning;Building+hybrid+AI-quantum+systems;Researcher+%40+AIU+%C2%B7+QAfrica+%C2%B7+QCircle;Writer+%C2%B7+Musician+%C2%B7+Digital+Artist)](https://git.io/typing-svg)
 
-[![X](https://img.shields.io/badge/X-%40astromovie_-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/astromovie_)
 ![Egypt](https://img.shields.io/badge/Egyptian-%26%20proud-CE1126?style=for-the-badge)
 ![Profile views](https://komarev.com/ghpvc/?username=astroelaa&style=for-the-badge&color=0e7c86)
 
@@ -69,7 +68,6 @@ I'm a **Computer Science student at Alexandria University** (2023–2027) with a
 
 ## Connect
 
-- 𝕏 (Twitter): [@astromovie_](https://x.com/astromovie_)
 - 📍 Egypt
 
 > "As a quantum engineer, I see the coming era of AI as a convergence of intelligence and computation. AI will increasingly act as a scientific collaborator, accelerating discovery, optimization, and problem solving, while quantum computing will expand the limits of what can be computed. The greatest value lies in their integration."
